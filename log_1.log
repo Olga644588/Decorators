@@ -1,0 +1,4 @@
+2025-11-20 22:41:32 | hello_world | args: (), kwargs: {} | returned: Hello World
+2025-11-20 22:41:32 | summator | args: (2, 2), kwargs: {} | returned: 4
+2025-11-20 22:41:32 | div | args: (6, 2), kwargs: {} | returned: 3.0
+2025-11-20 22:41:32 | summator | args: (4.3,), kwargs: {'b': 2.2} | returned: 6.5
